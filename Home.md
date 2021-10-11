@@ -42,6 +42,31 @@ Because of its relatively small size, a JWT can be sent through a URL, through a
 * Authorization
 * Information Exchange
 
+**Jest Framework**
+
+Jest is an open-source testing framework built on JavaScript.
+
+Jest provides a blended package of an assertion library along with a test runner and a built-in mocking library. It stands out by virtue of its simplicity, which makes it an ideal tool to test JavaScript Library Projects such as AngularJS, Vue JS, Node JS, Babel and TypeScript.
 
 
+**Benefits**
 
+* Speed and Performance
+* Easy to Migrate
+* Addition of Features and Configurations
+
+## Database Technology.
+
+### MongoDB
+
+MongoDB is a rich document-oriented NoSQL database.
+
+**Advantages of NoSQL database systems**
+
+* Consistency.
+* Scalability/Elasticity.
+* OOP(Object Oriented Programming).
+* High performance.
+* Document-oriented stores encapsulate key value pairs in JSON or JSON like documents. 
+* Easy integration with server side languages like PHP and JavaScript.
+* Economy : Store more data at less cost.
